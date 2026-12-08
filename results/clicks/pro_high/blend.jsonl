@@ -1,0 +1,312 @@
+{"image": "pro_high/0.jpg", "type": "icon", "source": "Dev", "output": "{\n    \"point_2d\": [\n        222,\n        359\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/1.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    \"530, 598\"\n  ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/2.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [467, 475]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/3.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [29, 646]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/4.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [276, 862]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/5.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [252, 337]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/6.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [620, 785]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/7.jpg", "type": "text", "source": "Dev", "output": "{\n    \"point_2d\": [\n        546, 606\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/8.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [900, 10],\n    \"point_2d\": [900, 10]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/9.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [380, 856]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/10.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [259, 327]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/11.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [130, 127]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/12.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [986, 10],\n    \"point_2d\": [990, 10]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/13.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [137, 100]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/14.jpg", "type": "text", "source": "CAD", "output": "{\n  \"point_2d\": [185, 107],\n  \"point_2d\": [192, 107]\n}", "hit": false, "valid": false}
+{"image": "pro_high/15.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [814, 10],\n    \"point_2d\": [826, 10]\n}", "hit": false, "valid": false}
+{"image": "pro_high/16.jpg", "type": "icon", "source": "CAD", "output": "{\n    \"point_2d\": [\n        150,\n        320\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/17.jpg", "type": "icon", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [300, 715]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/18.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [47, 117]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/19.jpg", "type": "icon", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [896, 21],\n    \"point_2d\": [900, 21]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/20.jpg", "type": "icon", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [885, 930]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/21.jpg", "type": "text", "source": "CAD", "output": "{\n  \"point_2d\": [206, 31, 247, 45]\n}", "hit": false, "valid": false}
+{"image": "pro_high/22.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [826, 58]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/23.jpg", "type": "icon", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [196, 42, 210, 53]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/24.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        986,\n        120\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/25.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    532, 792\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/26.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    210,\n    670\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/27.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    556, 807\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/28.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    230,\n    775\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/29.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        906,\n        83\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/30.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        790,\n        806\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/31.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        720,\n        130\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/32.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [137, 23]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/33.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        982,\n        54\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/34.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        850, 717\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/35.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        962,\n        15\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/36.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [107, 636]\n}", "hit": false, "valid": true}
+{"image": "pro_high/37.jpg", "type": "icon", "source": "Creative", "output": "{\n  \"point_2d\": [\n    470, 800\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/38.jpg", "type": "icon", "source": "Creative", "output": "{\n  \"point_2d\": [\n    670, 820\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/39.jpg", "type": "icon", "source": "Creative", "output": "{\n  \"point_2d\": [\n    58,\n    826\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/40.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [306, 597]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/41.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    126,\n    560\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/42.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [735, 792]\n}", "hit": false, "valid": true}
+{"image": "pro_high/43.jpg", "type": "icon", "source": "Creative", "output": "{\n  \"point_2d\": [27, 53],\n  \"point_2d\": [60, 53],\n  \"point_2d\": [100, 53],\n  \"point_2d\": [138, 53],\n  \"point_2d\": [175, 53],\n  \"point_2d\": [213", "hit": false, "valid": false}
+{"image": "pro_high/44.jpg", "type": "icon", "source": "Creative", "output": "{\n  \"point_2d\": [\n    446, 725\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/45.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [187, 574]\n}", "hit": true, "valid": true}
+{"image": "pro_high/46.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    336, 685\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/47.jpg", "type": "icon", "source": "Creative", "output": "{\n  \"point_2d\": [\n    926,\n    47\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/48.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [382, 382]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/49.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [604, 507]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/50.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [602, 452]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/51.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        496, 502\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/52.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        496, 517\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/53.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [\n        492, 527\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/54.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [600, 423]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/55.jpg", "type": "text", "source": "Scientific", "output": "{\n  \"point_2d\": [\n    \"546, 563\"\n  ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/56.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [18, 18]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/57.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [546, 489]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/58.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        492, 576\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/59.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [604, 483]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/60.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        390, 383\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/61.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    260,\n    76\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/62.jpg", "type": "icon", "source": "Office", "output": "```json\n{\n    \"point_2d\": [85, 60]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/63.jpg", "type": "icon", "source": "Office", "output": "```json\n{\n  \"point_2d\": [\n    185,\n    137\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/64.jpg", "type": "icon", "source": "Office", "output": "{\n  \"point_2d\": [\n    100,\n    930\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/65.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    915,\n    10\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/66.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    576, 367\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/67.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    100,\n    296\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/68.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    85,\n    10\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/69.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    476, 213\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/70.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        250,\n        267\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/71.jpg", "type": "icon", "source": "Office", "output": "```json\n{\n  \"point_2d\": [\n    496,\n    10\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/72.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [768, 690]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/73.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [630, 100]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/74.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [87, 18]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/75.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    137,\n    85\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/76.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        37,\n        353\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/77.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    360, 660\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/78.jpg", "type": "icon", "source": "Creative", "output": "{\n  \"point_2d\": [\n    156,\n    107\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/79.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    502, 595\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/80.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    856, 795\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/81.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    574, 747\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/82.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    500,\n    39\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/83.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    587, 613\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/84.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [576, 467]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/85.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        10,\n        10\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/86.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        896, 417\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/87.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [836, 574]\n    ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/88.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        [492, 383]\n    ]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/89.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [986, 26],\n    \"point_2d\": [986, 100]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/90.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    582, 10\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/91.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    836, 391\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/92.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [608, 376]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/93.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        526, 179\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/94.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    \"560, 440\"\n  ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/95.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [496, 153],\n        [500, 160]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/96.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        596,\n        117\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/97.jpg", "type": "icon", "source": "CAD", "output": "{\n    \"point_2d\": [\n        986,\n        946\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/98.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        [596, 107],\n        [608, 107]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/99.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [28, 143]\n}", "hit": false, "valid": true}
+{"image": "pro_high/100.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [226, 107]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/101.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [62, 65]\n}", "hit": false, "valid": true}
+{"image": "pro_high/102.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        [163, 79],\n        [175, 100]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/103.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        100,\n        120\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/104.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        100,\n        340\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/105.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [102, 79],\n    \"point_2d\": [102, 79]\n}", "hit": false, "valid": false}
+{"image": "pro_high/106.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [\n        570,\n        928\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/107.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        107,\n        137\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/108.jpg", "type": "text", "source": "OS", "output": "{\n    \"point_2d\": [\n        725, 277\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/109.jpg", "type": "text", "source": "OS", "output": "{\n    \"point_2d\": [37, 179]\n}", "hit": false, "valid": true}
+{"image": "pro_high/110.jpg", "type": "text", "source": "OS", "output": "{\n    \"point_2d\": [\n        602, 731\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/111.jpg", "type": "text", "source": "OS", "output": "{\n    \"point_2d\": [\n        626, 371\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/112.jpg", "type": "text", "source": "OS", "output": "```json\n{\n  \"point_2d\": [46, 517]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/113.jpg", "type": "text", "source": "OS", "output": "{\n    \"point_2d\": [\n        630, 770\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/114.jpg", "type": "text", "source": "OS", "output": "```json\n{\n  \"point_2d\": [\n    230,\n    87\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/115.jpg", "type": "text", "source": "OS", "output": "```json\n{\n  \"point_2d\": [\n    576, 190\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/116.jpg", "type": "text", "source": "OS", "output": "```json\n{\n  \"point_2d\": [843, 360]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/117.jpg", "type": "icon", "source": "OS", "output": "{\n    \"point_2d\": [\n        [690, 339]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/118.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n    \"point_2d\": [\n        436,\n        66\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/119.jpg", "type": "text", "source": "OS", "output": "{\n    \"point_2d\": [\n        668, 608\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/120.jpg", "type": "icon", "source": "OS", "output": "{\n  \"point_2d\": [\n    950,\n    10\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/121.jpg", "type": "text", "source": "OS", "output": "{\n  \"point_2d\": [\n    \"520, 337\"\n  ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/122.jpg", "type": "text", "source": "OS", "output": "```json\n{\n    \"point_2d\": [312, 10],\n    \"point_2d\": [312, 10]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/123.jpg", "type": "text", "source": "OS", "output": "{\n  \"point_2d\": [\n    550,\n    537\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/124.jpg", "type": "text", "source": "OS", "output": "```json\n{\n    \"point_2d\": [680, 37]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/125.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n  \"point_2d\": [\n    685, 460\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/126.jpg", "type": "text", "source": "OS", "output": "{\n    \"point_2d\": [\n        169, 760\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/127.jpg", "type": "text", "source": "OS", "output": "```json\n{\n  \"point_2d\": [\n    615, 230\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/128.jpg", "type": "text", "source": "OS", "output": "```json\n{\n    \"point_2d\": [876, 419]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/129.jpg", "type": "text", "source": "OS", "output": "```json\n{\n    \"point_2d\": [\n        [986, 10],\n        [992, 10]\n    ]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/130.jpg", "type": "text", "source": "OS", "output": "{\n  \"point_2d\": [\n    579,\n    542\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/131.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n    \"point_2d\": [600, 485]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/132.jpg", "type": "text", "source": "Scientific", "output": "{\n  \"point_2d\": [\n    260, 403\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/133.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        755,\n        326\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/134.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [\n        286, 432\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/135.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [\n    765,\n    175\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/136.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [\n    419, 307\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/137.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [\n    847,\n    964\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/138.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [\n    395,\n    367\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/139.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [\n    690,\n    426\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/140.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [\n        520,\n        275\n    ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/141.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        237,\n        56\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/142.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        400,\n        552\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/143.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [\n    435, 313\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/144.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [\n        526, 343\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/145.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [62, 87]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/146.jpg", "type": "icon", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        986,\n        137\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/147.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        100,\n        25\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/148.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        447,\n        770\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/149.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [\n        986,\n        45\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/150.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        542,\n        487\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/151.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [986, 45]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/152.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [\n        590,\n        195\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/153.jpg", "type": "icon", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        680,\n        570\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/154.jpg", "type": "icon", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        437, 370\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/155.jpg", "type": "icon", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        32,\n        130\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/156.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [82, 463]\n}", "hit": false, "valid": true}
+{"image": "pro_high/157.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [67, 143]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/158.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        986, 448\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/159.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [539, 307]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/160.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [77, 335]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/161.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [62, 359]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/162.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [44, 343]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/163.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [868, 439]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/164.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [10, 66]\n}", "hit": false, "valid": true}
+{"image": "pro_high/165.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [176, 145]\n    ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/166.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [70, 375]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/167.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [46, 270]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/168.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    956, 300\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/169.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [219, 234]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/170.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        330,\n        310\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/171.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [172, 562]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/172.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [326, 54]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/173.jpg", "type": "icon", "source": "Office", "output": "{\n  \"point_2d\": [\n    306, 137\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/174.jpg", "type": "text", "source": "Office", "output": "{\n  \"point_2d\": [\n    796, 380\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/175.jpg", "type": "icon", "source": "Office", "output": "{\n  \"point_2d\": [\n    396, 137\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/176.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [76, 85]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/177.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        [107, 143]\n    ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/178.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [126, 57]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/179.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        563, 735\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/180.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        513, 587\n    ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/181.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [[319, 683], [326, 686]]\n}\n```", "hit": true, "valid": false}
+{"image": "pro_high/182.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        600,\n        320\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/183.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        479, 910\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/184.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        983,\n        345\n    ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/185.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        52,\n        63\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/186.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [100, 273]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/187.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        632, 658\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/188.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        946, 483\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/189.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        517,\n        436\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/190.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        417, 932\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/191.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        430, 508\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/192.jpg", "type": "text", "source": "Dev", "output": "{\n    \"point_2d\": [120, 613]\n}", "hit": true, "valid": true}
+{"image": "pro_high/193.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    715, 714\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/194.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [\n    627, 107\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/195.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [747, 97]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/196.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [956, 591]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/197.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    307, 283\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/198.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [47, 552]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/199.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [\n        [608, 156]\n    ]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/200.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    408, 113\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/201.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [\n        [496, 107]\n    ]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/202.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [\n        119,\n        367\n    ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/203.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [182, 123]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/204.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [\n    100,\n    870\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/205.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [\n    87, 627\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/206.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n  \"point_2d\": [705, 313]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/207.jpg", "type": "icon", "source": "Dev", "output": "{\n    \"point_2d\": [\n        78,\n        39\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/208.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [508, 327]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/209.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    \"147, 367\"\n  ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/210.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n  \"point_2d\": [13, 627]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/211.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n  \"point_2d\": [\n    650, 237\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/212.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [237, 295]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/213.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [172, 56],\n    \"point_2d\": [173, 56]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/214.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [\n        400,\n        283\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/215.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [680, 385]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/216.jpg", "type": "text", "source": "CAD", "output": "```json\n{\"point_2d\": [120, 137]}\n```", "hit": false, "valid": true}
+{"image": "pro_high/217.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n  \"point_2d\": [550, 74]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/218.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [400, 480]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/219.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [30, 312]\n}", "hit": false, "valid": true}
+{"image": "pro_high/220.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [836, 107]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/221.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [23, 306]\n}", "hit": false, "valid": true}
+{"image": "pro_high/222.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [986, 137]\n}", "hit": false, "valid": true}
+{"image": "pro_high/223.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [137, 67]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/224.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [806, 107]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/225.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        [172, 149]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/226.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        280,\n        130\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/227.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [680, 550]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/228.jpg", "type": "text", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        202,\n        173\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/229.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [117, 984]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/230.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [576, 123]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/231.jpg", "type": "icon", "source": "Scientific", "output": "{\n  \"point_2d\": [\n    \"154, 59\"\n  ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/232.jpg", "type": "icon", "source": "Scientific", "output": "{\n    \"point_2d\": [\n        [156, 62]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/233.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [\n        [976, 970]\n    ]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/234.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [330, 489]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/235.jpg", "type": "text", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [\n    512,\n    374\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/236.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n  \"point_2d\": [17, 43]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/237.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [826, 117]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/238.jpg", "type": "icon", "source": "Scientific", "output": "{\n  \"point_2d\": [\n    876,\n    107\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/239.jpg", "type": "icon", "source": "Scientific", "output": "```json\n{\n    \"point_2d\": [986, 56],\n    \"point_2d\": [992, 56]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/240.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [19, 646]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/241.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [\n        [690, 55],\n        [700, 55]\n    ]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/242.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n  \"point_2d\": [\n    100,\n    130\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/243.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        896, 573\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/244.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [87, 167]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/245.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [285, 359]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/246.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        950,\n        670\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/247.jpg", "type": "text", "source": "Creative", "output": "{\n    \"point_2d\": [\n        442,\n        329\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/248.jpg", "type": "text", "source": "Creative", "output": "{\n  \"point_2d\": [\n    27,\n    26\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/249.jpg", "type": "icon", "source": "Creative", "output": "{\n    \"point_2d\": [\n        [100, 25],\n        [110, 25],\n        [120, 25],\n        [130, 25],\n        [140, 25],\n        [150, 25],\n        [160, 25],\n        [170, 2", "hit": false, "valid": false}
+{"image": "pro_high/250.jpg", "type": "icon", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [10, 21]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/251.jpg", "type": "text", "source": "Creative", "output": "```json\n{\n    \"point_2d\": [153, 153]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/252.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [276, 695]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/253.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [392, 301]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/254.jpg", "type": "text", "source": "CAD", "output": "{\n    \"point_2d\": [\n        222, 731\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/255.jpg", "type": "text", "source": "CAD", "output": "{\n  \"point_2d\": [\n    326, 717\n  ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/256.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [247, 372]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/257.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [636, 234]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/258.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [385, 730]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/259.jpg", "type": "icon", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [\n        392, 329\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/260.jpg", "type": "icon", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [630, 836]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/261.jpg", "type": "icon", "source": "CAD", "output": "```json\n{\n    \"point_2d\": [\n        [638, 943]\n    ]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/262.jpg", "type": "text", "source": "CAD", "output": "```json\n{\n  \"point_2d\": [\n    396, 394\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/263.jpg", "type": "text", "source": "CAD", "output": "{\n  \"point_2d\": [\n    \"227, 353\"\n  ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/264.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n  \"point_2d\": [\n    90,\n    10\n  ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/265.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [660, 247]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/266.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [\n    732,\n    32\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/267.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n  \"point_2d\": [701, 387]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/268.jpg", "type": "text", "source": "Dev", "output": "{\n    \"point_2d\": [126, 192]\n}", "hit": true, "valid": true}
+{"image": "pro_high/269.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [339, 317]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/270.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [137, 170]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/271.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [679, 496]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/272.jpg", "type": "text", "source": "Dev", "output": "{\n    \"point_2d\": [885, 303]\n}", "hit": true, "valid": true}
+{"image": "pro_high/273.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    568, 568\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/274.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [576, 772]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/275.jpg", "type": "icon", "source": "Dev", "output": "```json\n{\n    \"point_2d\": [650, 470]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/276.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [985, 89]\n}", "hit": true, "valid": true}
+{"image": "pro_high/277.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [170, 280]\n}", "hit": false, "valid": true}
+{"image": "pro_high/278.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    600,\n    390\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/279.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n  \"point_2d\": [\n    656, 356\n  ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/280.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [146, 143]\n}", "hit": false, "valid": true}
+{"image": "pro_high/281.jpg", "type": "text", "source": "Dev", "output": "{\n    \"point_2d\": [\n        606, 203\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/282.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    33,\n    620\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/283.jpg", "type": "text", "source": "Dev", "output": "```json\n{\n  \"point_2d\": [796, 300]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/284.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [\n    900,\n    976\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/285.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [\n    500, 380\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/286.jpg", "type": "text", "source": "Dev", "output": "{\n  \"point_2d\": [137, 936]\n}", "hit": false, "valid": true}
+{"image": "pro_high/287.jpg", "type": "icon", "source": "Dev", "output": "{\n  \"point_2d\": [16, 100]\n}", "hit": false, "valid": true}
+{"image": "pro_high/288.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n  \"point_2d\": [62, 553]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/289.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n    \"point_2d\": [608, 10],\n    \"point_2d\": [615, 10]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/290.jpg", "type": "text", "source": "OS", "output": "{\n  \"point_2d\": [\n    \"527, 652\"\n  ]\n}", "hit": true, "valid": false}
+{"image": "pro_high/291.jpg", "type": "text", "source": "OS", "output": "```json\n{\n    \"point_2d\": [532, 100]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/292.jpg", "type": "icon", "source": "OS", "output": "{\n    \"point_2d\": [876, 173]\n}", "hit": false, "valid": true}
+{"image": "pro_high/293.jpg", "type": "icon", "source": "OS", "output": "{\n    \"point_2d\": [\n        650, 459\n    ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/294.jpg", "type": "text", "source": "OS", "output": "```json\n{\n    \"point_2d\": [408, 473]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/295.jpg", "type": "text", "source": "OS", "output": "```json\n{\n    \"point_2d\": [126, 203]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/296.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n    \"point_2d\": [963, 934]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/297.jpg", "type": "icon", "source": "OS", "output": "{\n  \"point_2d\": [\n    96, 462\n  ]\n}", "hit": false, "valid": true}
+{"image": "pro_high/298.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n    \"point_2d\": [729, 173]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/299.jpg", "type": "icon", "source": "OS", "output": "```json\n{\n    \"point_2d\": [276, 82],\n    \"point_2d\": [276, 82]\n}\n```", "hit": false, "valid": false}
+{"image": "pro_high/300.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        630, 521\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/301.jpg", "type": "icon", "source": "Office", "output": "```json\n{\n    \"point_2d\": [\n        376, 143\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/302.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [\n        [270, 215]\n    ]\n}\n```", "hit": true, "valid": false}
+{"image": "pro_high/303.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        [196, 143]\n    ]\n}", "hit": false, "valid": false}
+{"image": "pro_high/304.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [\n        420, 156\n    ]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/305.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        259, 146\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/306.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [192, 143]\n}\n```", "hit": true, "valid": true}
+{"image": "pro_high/307.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [462, 307]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/308.jpg", "type": "text", "source": "Office", "output": "{\n    \"point_2d\": [\n        567, 339\n    ]\n}", "hit": true, "valid": true}
+{"image": "pro_high/309.jpg", "type": "icon", "source": "Office", "output": "```json\n{\n    \"point_2d\": [\n        456, 159\n    ]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/310.jpg", "type": "text", "source": "Office", "output": "```json\n{\n    \"point_2d\": [546, 246]\n}\n```", "hit": false, "valid": true}
+{"image": "pro_high/311.jpg", "type": "icon", "source": "Office", "output": "```json\n{\n    \"point_2d\": [843, 327]\n}\n```", "hit": false, "valid": true}
