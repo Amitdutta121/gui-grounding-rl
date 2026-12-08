@@ -1,4 +1,4 @@
-# Point and Click
+# GUI Grounding with RL
 
 I fine-tuned a 0.8B vision-language model to click on things: you give it a screenshot and an
 instruction, and it returns a point. SFT followed by GRPO took it from 72.6% to 81.7% on
