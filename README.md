@@ -1,14 +1,15 @@
-# Teaching a 0.8B vision model to click
+# click-grpo
 
-Given a screenshot and an instruction, this model returns the point to click. Supervised
-fine-tuning (SFT) followed by reinforcement learning (GRPO) raised its accuracy on
-[ScreenSpot-v2](https://huggingface.co/datasets/HongxinLi/ScreenSpot_v2) **from 72.6% to 81.7%**,
-trained on one 10 GB RTX 3080.
+I fine-tuned a 0.8B vision-language model to click on things: you give it a screenshot and an
+instruction, and it returns a point. SFT followed by GRPO took it from 72.6% to 81.7% on
+[ScreenSpot-v2](https://huggingface.co/datasets/HongxinLi/ScreenSpot_v2), on a single RTX 3080
+(10 GB).
 
-![Blender screenshot: before training the model clicks empty space, after training it clicks UV Sphere](assets/click_example.png)
+![The model's clicks before and after training, in seven screenshots](assets/demo.gif)
 
-*Instruction: "Generate a spherical mesh." Cropped for display. Screenshot from
-[ScreenSpot-Pro](https://huggingface.co/datasets/likaixin/ScreenSpot-Pro).*
+These are the model's real answers on
+[ScreenSpot-Pro](https://huggingface.co/datasets/likaixin/ScreenSpot-Pro) screenshots, with the
+cursor animated between them ([mp4](assets/demo.mp4)).
 
 ## Results
 
@@ -17,26 +18,42 @@ trained on one 10 GB RTX 3080.
 | Starting model | 72.6% | |
 | GRPO | 77.0% | +4.5 (2.4 to 6.7) |
 | SFT | 77.1% | +4.6 (2.2 to 7.0) |
-| SFT, then more SFT (control) | 78.2% | +5.7 (3.3 to 8.1) |
-| **SFT, then GRPO** | **81.7%** | **+9.1 (7.0 to 11.4)** |
+| SFT → SFT (control) | 78.2% | +5.7 (3.3 to 8.1) |
+| **SFT → GRPO** | **81.7%** | **+9.1 (7.0 to 11.4)** |
 
-- **RL helped beyond extra training.** With the same examples and number of steps, a GRPO second
-  stage beat an SFT second stage by 3.5 points (2.0 to 4.9).
-- **Nothing else broke.** On seven general vision benchmarks, the final model's average moved by
-  −0.3 points (−0.9 to 0.2), with no significant drop on any of them.
+The control matters here. SFT → GRPO had twice the training of plain SFT, so I also ran SFT → SFT
+with the same examples and step count. GRPO still won by 3.5 points (2.0 to 4.9).
 
-On a sample of 312 of ScreenSpot-Pro's 1,581 tasks, which use professional apps and tiny targets:
+I also checked that click training didn't hurt the model elsewhere. Averaged over seven general
+vision benchmarks it changed by -0.3 points (-0.9 to 0.2), and none of them dropped significantly.
 
-| ScreenSpot-Pro sample | Starting model | SFT, then SFT | SFT, then GRPO |
+ScreenSpot-Pro is much harder (professional apps, tiny targets). I ran 312 of its 1,581 tasks:
+
+| ScreenSpot-Pro sample | Starting model | SFT → SFT | SFT → GRPO |
 |---|---|---|---|
 | Normal resolution (0.9 MP) | 10.6% | 13.5% | **17.3%** |
 | Two-pass zoom | 17.0% | 26.0% | **26.9%** |
 | High resolution (3.7 MP) | 29.5% | 42.9% | **44.9%** |
 
-The gain is all in text targets. At high resolution, accuracy on icons stayed at 13.4%. GRPO's edge
-over SFT is significant only at normal resolution, the size used in training.
+All of the gain is on text targets. Icons stayed at 13.4% at high resolution. GRPO only beats SFT
+significantly at normal resolution, which is what it was trained on.
 
-To recompute every number from the saved model outputs, without a GPU:
+### Examples
+
+Red cross: before training. Green dot: after SFT and GRPO.
+
+| | |
+|---|---|
+| ![Blender: clicks UV Sphere after training](assets/examples/blender.jpg) | ![VS Code: clicks Python 3.9.13 after training](assets/examples/vscode.jpg) |
+| ![Zoom: clicks New meeting after training](assets/examples/zoom.jpg) | ![Word: clicks the Alignment menu after training](assets/examples/word.jpg) |
+| ![PowerPoint: clicks Flip Vertical after training](assets/examples/powerpoint.jpg) | ![Excel: clicks Format Cells after training](assets/examples/excel.jpg) |
+
+I picked these by hand. Over the whole sample at high resolution, training fixed 58 tasks, broke 10,
+and left 162 wrong. It still misses most icons:
+
+<img src="assets/examples/blender_miss.jpg" width="50%" alt="Blender: both models miss the blur tool icon">
+
+The saved model outputs are in `results/`, so you can recompute the numbers without a GPU:
 
 ```bash
 pip install -e .
@@ -45,26 +62,29 @@ python -m clickrl.report
 
 ## How it works
 
-1. **Starting model.** The 50/50 weight average of two related models,
-   [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) and
-   [VisionPsy2-850M](https://huggingface.co/qvac/VisionPsy2-850M), with Qwen's vision encoder.
-   VisionPsy2 is stronger overall but worse at counting. The average restores counting (67.8% to
-   75.8% on CountBenchQA) at a cost of 0.5 points on the seven-benchmark mean.
-2. **SFT.** A LoRA on the language model learns to output the center of the target. The vision
-   encoder stays frozen.
-3. **GRPO.** The model makes eight attempts at each screenshot. An attempt earns 1 if it is valid
-   JSON with one point inside the target, and 0 otherwise. Each attempt is compared with its own
-   group's average, so no value model is needed. See [`grpo.py`](src/clickrl/grpo.py).
+The starting model is a 50/50 weight average of
+[Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) and
+[VisionPsy2-850M](https://huggingface.co/qvac/VisionPsy2-850M), with Qwen's vision encoder.
+VisionPsy2 is better overall but worse at counting. Averaging the two brings counting back (67.8% to
+75.8% on CountBenchQA) and costs 0.5 points on the seven-benchmark mean.
 
-### What went wrong along the way
+For SFT, a rank-32 LoRA on the language model learns to output the center of the target box. The
+vision encoder is frozen.
 
-- **Reward hacking.** The first reward only looked for two numbers in the output. GRPO drifted into
-  answers like `{"point_2d": ["179, 412]`, which scored 77.1% while *none* of the 1,272 was valid
-  JSON. The [reward](src/clickrl/clicks.py) now requires valid JSON.
-- **Test leakage.** The training dataset contained 176 ScreenSpot items, plus 9 screenshots nearly
-  identical to test ones. [`prepare_clicks.py`](src/clickrl/prepare_clicks.py) removes both.
+For GRPO, the model samples eight answers per screenshot. An answer gets reward 1 if it is valid JSON
+with a single point inside the box, and 0 otherwise. The loss is in
+[`grpo.py`](src/clickrl/grpo.py).
 
-## Reproduce it
+## Two bugs worth knowing about
+
+My first reward just looked for two numbers in the output, and GRPO found the loophole. It drifted to
+answers like `{"point_2d": ["179, 412]`, which scored 77.1% without a single valid JSON answer in
+1,272. The [reward](src/clickrl/clicks.py) now requires valid JSON.
+
+The training set (WaveUI) also contained 176 ScreenSpot items and 9 near-copies of test screenshots.
+[`prepare_clicks.py`](src/clickrl/prepare_clicks.py) filters them out.
+
+## Reproducing
 
 You need Linux or WSL with a 10 GB NVIDIA GPU for training, and
 [llama.cpp](https://github.com/ggml-org/llama.cpp)'s `llama-server` on your `PATH` for evaluation.
@@ -115,20 +135,19 @@ learning rate, 1e-4.
 
 </details>
 
+To rebuild the video and example images, install ffmpeg, run `python -m clickrl.prepare_pro sample`,
+then `python -m clickrl.demo`.
+
 To run the tests: `pip install -e ".[dev]"`, then `pytest`.
 
-## Limits
+## Limitations
 
-- **One training run per method.** The intervals cover the test questions, not variation between
-  runs.
-- **GRPO ran out of variety.** By the end, only about one example in ten had both hits and misses
-  among its eight attempts, so most taught the model nothing.
-- **The ScreenSpot-Pro numbers come from a sample,** so they are not comparable with its
-  leaderboard.
-- **It clicks, but it does not plan.** It handles one instruction at a time.
+I only trained each method once, so the intervals cover test-set noise but not seed-to-seed
+variation. By the end of GRPO only about one group in ten had both hits and misses, so most samples
+gave no gradient. And the ScreenSpot-Pro numbers are from a subset, so don't compare them with the
+leaderboard.
 
 ## License
 
-The code is [MIT](LICENSE) licensed. The models and datasets keep their own licenses.
-[WaveUI](https://huggingface.co/datasets/agentsea/wave-ui-25k), the training data, does not list
-one, so check before using a model trained on it.
+MIT for the code. Models and datasets keep their own licenses;
+[WaveUI](https://huggingface.co/datasets/agentsea/wave-ui-25k) doesn't list one.
